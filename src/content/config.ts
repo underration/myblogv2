@@ -14,7 +14,7 @@ const articles = defineCollection({
         readingDuration: z.number(),
         isDraft: z.boolean().default(false),
         updatedDate: z.coerce.date().optional(),
-        author: z.string().default('naoya'),
+        author: z.string().default('underration'),
         relatedArticles: z.array(reference('articles')).optional(),
     }),
 });

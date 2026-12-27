@@ -1,4 +1,4 @@
-# Naoya's Personal Website
+# underration's Personal Website
 
 ## Getting Started
 Install Dependencies
@@ -29,7 +29,7 @@ Inside of your Astro project, you'll see the following folders and files:
 /
 ├── public/
 │   └── favicon.ico
-│   └── social-image.svg
+│   └── underration.png
 ├── src/
 │   ├── actions/
 │   │   └── # Astro server actions
